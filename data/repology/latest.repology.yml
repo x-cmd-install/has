@@ -1,3 +1,43 @@
+- repo: nix_stable_24_11
+  srcname: has
+  visiblename: has
+  version: 1.5.0
+  origversion: null
+  status: outdated
+  summary: Checks presence of various command line tools and their versions on the path
+  maintainers:
+    - wuzhenyu@ustc.edu
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: has
+  visiblename: has
+  version: 1.5.0
+  origversion: null
+  status: outdated
+  summary: Checks presence of various command line tools and their versions on the path
+  maintainers:
+    - wuzhenyu@ustc.edu
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: has
+  visiblename: has
+  version: 1.5.2
+  origversion: null
+  status: outdated
+  summary: Checks presence of various command line tools and their versions on the path
+  maintainers:
+    - wuzhenyu@ustc.edu
+  licenses:
+    - MIT
+- repo: homebrew
+  srcname: has
+  visiblename: has
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Checks presence of various command-line tools and their versions on the path
 - repo: altsisyphus
   srcname: has
   binnames:
@@ -53,13 +93,6 @@
   origversion: null
   status: newest
   summary: Checks presence of various command-line tools and their versions on the path
-- repo: homebrew
-  srcname: has
-  visiblename: has
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Checks presence of various command-line tools and their versions on the path
 - repo: nix_stable_24_05
   srcname: has
   visiblename: has
@@ -71,29 +104,7 @@
     - wuzhenyu@ustc.edu
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: has
-  visiblename: has
-  version: 1.5.0
-  origversion: null
-  status: outdated
-  summary: Checks presence of various command line tools and their versions on the path
-  maintainers:
-    - wuzhenyu@ustc.edu
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: has
-  visiblename: has
-  version: 1.5.0
-  origversion: null
-  status: outdated
-  summary: Checks presence of various command line tools and their versions on the path
-  maintainers:
-    - wuzhenyu@ustc.edu
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: has
   visiblename: has
   version: 1.5.2
@@ -104,7 +115,7 @@
     - wuzhenyu@ustc.edu
   licenses:
     - MIT
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: has
   visiblename: has
   version: 1.5.2
@@ -124,5 +135,14 @@
   summary: Checks presence of various command line tools and their versions on the path
   maintainers:
     - wuzhenyu@ustc.edu
+  licenses:
+    - MIT
+- repo: scoop
+  subrepo: main
+  binname: has
+  visiblename: has
+  version: 1.6.0
+  origversion: null
+  status: newest
   licenses:
     - MIT
