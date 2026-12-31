@@ -26,13 +26,13 @@ Total: **724** lines of code across **17** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4 / 10**
+Overall score: **3.3 / 10**
 
 Lowest-scoring checks:
 
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -56,21 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 1 | 1 | 2 | 0 | 0 | 9 |
-| 360d | 2026-01-04 | 1 | 6 | 3 | 0 | 0 | 11 |
-| last720d | 2025-01-09 | 3 | 9 | 4 | 2 | 1 | 20 |
-
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/has). **5** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `1.5.2` | ⚠️ outdated |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 1 | 1 | 2 | 0 | 0 | 9 |
+| 360d | 2026-01-05 | 1 | 6 | 3 | 0 | 0 | 11 |
+| last720d | 2025-01-10 | 3 | 9 | 4 | 2 | 1 | 20 |
 
 ## Improve this data
 
@@ -81,4 +72,4 @@ Install metadata for has lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:00:10Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:01:32Z._
